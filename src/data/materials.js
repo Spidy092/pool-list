@@ -57,11 +57,26 @@ export const materials = [
   { id: 'upvc_3inch', category: 'pipes', name: '3" UPVC Pipe', nameKannada: '3" UPVC ಪೈಪ್', size: '3"', unit: 'Length', unitType: 'pipes' },
   { id: 'upvc_4inch', category: 'pipes', name: '4" UPVC Pipe', nameKannada: '4" UPVC ಪೈಪ್', size: '4"', unit: 'Length', unitType: 'pipes' },
   { id: 'upvc_6inch', category: 'pipes', name: '6" UPVC Pipe', nameKannada: '6" UPVC ಪೈಪ್', size: '6"', unit: 'Length', unitType: 'pipes' },
+  // Special Gauge Pipes
+  { id: 'pipe_20mm_15g', category: 'pipes', name: '20mm PVC Pipe (15 Gauge)', nameKannada: '20mm ಪೈಪ್ 15 ಗೇಜ್', size: '20mm', unit: 'Length', unitType: 'pipes' },
+  { id: 'pipe_63mm_6g', category: 'pipes', name: '63mm PVC Pipe (6 Gauge)', nameKannada: '63mm ಪೈಪ್ 6 ಗೇಜ್', size: '63mm', unit: 'Length', unitType: 'pipes' },
+  { id: 'pipe_90mm_6g', category: 'pipes', name: '90mm PVC Pipe (6 Gauge)', nameKannada: '90mm ಪೈಪ್ 6 ಗೇಜ್', size: '90mm', unit: 'Length', unitType: 'pipes' },
+  { id: 'pipe_110mm_6g', category: 'pipes', name: '110mm PVC Pipe (6 Gauge)', nameKannada: '110mm ಪೈಪ್ 6 ಗೇಜ್', size: '110mm', unit: 'Length', unitType: 'pipes' },
   // Flexible Pipe
   { id: 'flex_pipe_1.5inch', category: 'pipes', name: '1.5" Flexible Pipe', nameKannada: '1.5" ಫ್ಲೆಕ್ಸಿಬಲ್ ಪೈಪ್', size: '1.5"', unit: 'Meter', unitType: 'pipes' },
   { id: 'flex_pipe_2inch', category: 'pipes', name: '2" Flexible Pipe', nameKannada: '2" ಫ್ಲೆಕ್ಸಿಬಲ್ ಪೈಪ್', size: '2"', unit: 'Meter', unitType: 'pipes' },
+  // Backwash Hose
+  { id: 'backwash_hose', category: 'pipes', name: 'Backwash Hose', nameKannada: 'ಬ್ಯಾಕ್‌ವಾಶ್ ಹೋಸ್', size: '', unit: 'Meter', unitType: 'pipes' },
 
   // ========== FITTINGS ========== (with subGroup for grouping)
+  // Bends (Long Sweep)
+  { id: 'bend_20mm', category: 'fittings', subGroup: 'Bends', name: '20mm Bend', nameKannada: '20mm ಬೆಂಡ್', size: '20mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_25mm', category: 'fittings', subGroup: 'Bends', name: '25mm Bend', nameKannada: '25mm ಬೆಂಡ್', size: '25mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_32mm', category: 'fittings', subGroup: 'Bends', name: '32mm Bend', nameKannada: '32mm ಬೆಂಡ್', size: '32mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_40mm', category: 'fittings', subGroup: 'Bends', name: '40mm Bend', nameKannada: '40mm ಬೆಂಡ್', size: '40mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_50mm', category: 'fittings', subGroup: 'Bends', name: '50mm Bend', nameKannada: '50mm ಬೆಂಡ್', size: '50mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_63mm', category: 'fittings', subGroup: 'Bends', name: '63mm Bend', nameKannada: '63mm ಬೆಂಡ್', size: '63mm', unit: 'Nos', unitType: 'default' },
+  { id: 'bend_75mm', category: 'fittings', subGroup: 'Bends', name: '75mm Bend', nameKannada: '75mm ಬೆಂಡ್', size: '75mm', unit: 'Nos', unitType: 'default' },
   // 90° Elbows
   { id: 'elbow_20mm', category: 'fittings', subGroup: 'Elbows 90°', name: '20mm Elbow', nameKannada: '20mm ಎಲ್ಬೋ', size: '20mm', unit: 'Nos', unitType: 'default' },
   { id: 'elbow_25mm', category: 'fittings', subGroup: 'Elbows 90°', name: '25mm Elbow', nameKannada: '25mm ಎಲ್ಬೋ', size: '25mm', unit: 'Nos', unitType: 'default' },
@@ -261,6 +276,17 @@ export const materials = [
   { id: 'thread_ball', category: 'chemicals', name: 'Thread Ball (Teflon)', nameKannada: 'ಥ್ರೆಡ್ ಬಾಲ್ (ಟೆಫ್ಲಾನ್)', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'silicon_sealant', category: 'chemicals', name: 'Silicon Sealant', nameKannada: 'ಸಿಲಿಕಾನ್ ಸೀಲೆಂಟ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'araldite', category: 'chemicals', name: 'Araldite', nameKannada: 'ಅರಾಲ್ಡೈಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  // Pool Treatment Chemicals
+  { id: 'chlorine_tablet', category: 'chemicals', name: 'Chlorine Tablet (TCCA 90%)', nameKannada: 'ಕ್ಲೋರಿನ್ ಟ್ಯಾಬ್ಲೆಟ್', size: '200g', unit: 'Kg', unitType: 'default' },
+  { id: 'chlorine_granule', category: 'chemicals', name: 'Chlorine Granule (TCCA)', nameKannada: 'ಕ್ಲೋರಿನ್ ಗ್ರ್ಯಾನ್ಯೂಲ್', size: '', unit: 'Kg', unitType: 'default' },
+  { id: 'liquid_chlorine', category: 'chemicals', name: 'Liquid Chlorine (Sodium Hypochlorite)', nameKannada: 'ಲಿಕ್ವಿಡ್ ಕ್ಲೋರಿನ್', size: '', unit: 'Liter', unitType: 'default' },
+  { id: 'alum', category: 'chemicals', name: 'Alum (Flocculant)', nameKannada: 'ಅಲಮ್ (ಫ್ಲೊಕ್ಯುಲೆಂಟ್)', size: '', unit: 'Kg', unitType: 'default' },
+  { id: 'ph_plus', category: 'chemicals', name: 'pH Plus (Soda Ash)', nameKannada: 'pH ಪ್ಲಸ್', size: '', unit: 'Kg', unitType: 'default' },
+  { id: 'ph_minus', category: 'chemicals', name: 'pH Minus (HCL)', nameKannada: 'pH ಮೈನಸ್', size: '', unit: 'Liter', unitType: 'default' },
+  { id: 'algaecide', category: 'chemicals', name: 'Algaecide', nameKannada: 'ಆಲ್ಗೆಸೈಡ್', size: '', unit: 'Liter', unitType: 'default' },
+  { id: 'clarifier', category: 'chemicals', name: 'Clarifier / Flocculant', nameKannada: 'ಕ್ಲಾರಿಫೈಯರ್', size: '', unit: 'Liter', unitType: 'default' },
+  { id: 'anti_scale', category: 'chemicals', name: 'Anti-Scale Chemical', nameKannada: 'ಆಂಟಿ-ಸ್ಕೇಲ್', size: '', unit: 'Liter', unitType: 'default' },
+  { id: 'copper_sulphate', category: 'chemicals', name: 'Copper Sulphate', nameKannada: 'ಕಾಪರ್ ಸಲ್ಫೇಟ್', size: '', unit: 'Kg', unitType: 'default' },
 
   // ========== ACCESSORIES & TOOLS ==========
   { id: 'waterproof_tape', category: 'accessories', name: 'Waterproof Tape', nameKannada: 'ವಾಟರ್‌ಪ್ರೂಫ್ ಟೇಪ್', size: '', unit: 'Nos', unitType: 'default' },
@@ -278,6 +304,20 @@ export const materials = [
   { id: 'test_plug', category: 'accessories', name: 'Test Plug', nameKannada: 'ಟೆಸ್ಟ್ ಪ್ಲಗ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'ms_drill_bit_10mm', category: 'accessories', name: '10mm MS Drill Bit', nameKannada: '10mm MS ಡ್ರಿಲ್ ಬಿಟ್', size: '10mm', unit: 'Nos', unitType: 'default' },
   { id: 'blade', category: 'accessories', name: 'Blade (Cutter)', nameKannada: 'ಬ್ಲೇಡ್ (ಕಟ್ಟರ್)', size: '', unit: 'Nos', unitType: 'default' },
+  // Pool Cleaning Tools
+  { id: 'pool_brush', category: 'accessories', name: 'Pool Brush', nameKannada: 'ಪೂಲ್ ಬ್ರಶ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'leaf_net', category: 'accessories', name: 'Leaf Net / Skimmer Net', nameKannada: 'ಲೀಫ್ ನೆಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'vacuum_head', category: 'accessories', name: 'Vacuum Head', nameKannada: 'ವ್ಯಾಕ್ಯೂಮ್ ಹೆಡ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'telescopic_pole', category: 'accessories', name: 'Telescopic Pole', nameKannada: 'ಟೆಲಿಸ್ಕೋಪಿಕ್ ಪೋಲ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'leaf_trap', category: 'accessories', name: 'Leaf Trap / Hair & Lint Pot', nameKannada: 'ಲೀಫ್ ಟ್ರ್ಯಾಪ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'ph_test_kit', category: 'accessories', name: 'pH & Chlorine Test Kit', nameKannada: 'pH ಟೆಸ್ಟ್ ಕಿಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'pool_solar_cover', category: 'accessories', name: 'Pool Solar Cover / Blanket', nameKannada: 'ಪೂಲ್ ಕವರ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'dosing_pump', category: 'accessories', name: 'Dosing Pump', nameKannada: 'ಡೋಸಿಂಗ್ ಪಂಪ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'water_level_controller', category: 'accessories', name: 'Water Level Controller', nameKannada: 'ವಾಟರ್ ಲೆವೆಲ್ ಕಂಟ್ರೋಲರ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'flow_switch', category: 'accessories', name: 'Flow Switch', nameKannada: 'ಫ್ಲೋ ಸ್ವಿಚ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'pool_heater', category: 'accessories', name: 'Pool Heater', nameKannada: 'ಪೂಲ್ ಹೀಟರ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'counter_current', category: 'accessories', name: 'Counter Current Unit', nameKannada: 'ಕೌಂಟರ್ ಕರೆಂಟ್ ಯುನಿಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'overflow_channel', category: 'accessories', name: 'Overflow Channel / Gutter', nameKannada: 'ಓವರ್‌ಫ್ಲೋ ಚಾನಲ್', size: '', unit: 'Meter', unitType: 'pipes' },
 ];
 
 // Predefined site names for quick selection (empty – sites come from saved list history)

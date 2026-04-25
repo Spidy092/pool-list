@@ -29,6 +29,8 @@ export const materials = [
   { id: 'filter_pump_1.5hp', category: 'pumps', name: 'Filter Pump 1.5HP', nameKannada: 'ಫಿಲ್ಟರ್ ಪಂಪ್ 1.5HP', size: '1.5 HP', unit: 'Nos', unitType: 'default' },
   { id: 'filter_pump_2hp', category: 'pumps', name: 'Filter Pump 2HP', nameKannada: 'ಫಿಲ್ಟರ್ ಪಂಪ್ 2HP', size: '2 HP', unit: 'Nos', unitType: 'default' },
   { id: 'filter_pump_3hp', category: 'pumps', name: 'Filter Pump 3HP', nameKannada: 'ಫಿಲ್ಟರ್ ಪಂಪ್ 3HP', size: '3 HP', unit: 'Nos', unitType: 'default' },
+  { id: 'pump_stand', category: 'pumps', name: 'Pump Stand', nameKannada: 'ಪಂಪ್ ಸ್ಟ್ಯಾಂಡ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'vibration_pad', category: 'pumps', name: 'Vibration Pad', nameKannada: 'ವೈಬ್ರೇಶನ್ ಪ್ಯಾಡ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'air_blower', category: 'pumps', name: 'Air Blower', nameKannada: 'ಏರ್ ಬ್ಲೋವರ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'jacuzzi_pump', category: 'pumps', name: 'Jacuzzi Pump', nameKannada: 'ಜಕೂಜಿ ಪಂಪ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'submersible_pump', category: 'pumps', name: 'Submersible Pump', nameKannada: 'ಸಬ್‌ಮರ್ಸಿಬಲ್ ಪಂಪ್', size: '', unit: 'Nos', unitType: 'default' },
@@ -93,14 +95,22 @@ export const materials = [
   { id: 'endcap_50mm', category: 'fittings', subGroup: 'End Caps', name: '50mm End Cap', nameKannada: '50mm ಎಂಡ್ ಕ್ಯಾಪ್', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'endcap_63mm', category: 'fittings', subGroup: 'End Caps', name: '63mm End Cap', nameKannada: '63mm ಎಂಡ್ ಕ್ಯಾಪ್', size: '63mm', unit: 'Nos', unitType: 'default' },
   { id: 'endcap_75mm', category: 'fittings', subGroup: 'End Caps', name: '75mm End Cap', nameKannada: '75mm ಎಂಡ್ ಕ್ಯಾಪ್', size: '75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'endcap_90mm', category: 'fittings', subGroup: 'End Caps', name: '90mm End Cap', nameKannada: '90mm ಎಂಡ್ ಕ್ಯಾಪ್', size: '90mm', unit: 'Nos', unitType: 'default' },
+  { id: 'endcap_2inch_upvc', category: 'fittings', subGroup: 'End Caps', name: '2" UPVC End Cap', nameKannada: '2" UPVC ಎಂಡ್ ಕ್ಯಾಪ್', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'endcap_2.5inch_upvc', category: 'fittings', subGroup: 'End Caps', name: '2.5" UPVC End Cap', nameKannada: '2.5" UPVC ಎಂಡ್ ಕ್ಯಾಪ್', size: '2.5"', unit: 'Nos', unitType: 'default' },
   // Reducers (RB)
   { id: 'rb_63x50', category: 'fittings', subGroup: 'Reducers', name: '63x50mm RB', nameKannada: '63x50mm ಆರ್‌ಬಿ', size: '63x50mm', unit: 'Nos', unitType: 'default' },
+  { id: 'rb_63x32', category: 'fittings', subGroup: 'Reducers', name: '63x32mm RB', nameKannada: '63x32mm ಆರ್‌ಬಿ', size: '63x32mm', unit: 'Nos', unitType: 'default' },
+  { id: 'rb_63x20', category: 'fittings', subGroup: 'Reducers', name: '63x20mm RB', nameKannada: '63x20mm ಆರ್‌ಬಿ', size: '63x20mm', unit: 'Nos', unitType: 'default' },
   { id: 'rb_75x63', category: 'fittings', subGroup: 'Reducers', name: '75x63mm RB', nameKannada: '75x63mm ಆರ್‌ಬಿ', size: '75x63mm', unit: 'Nos', unitType: 'default' },
   { id: 'rb_90x75', category: 'fittings', subGroup: 'Reducers', name: '90x75mm RB', nameKannada: '90x75mm ಆರ್‌ಬಿ', size: '90x75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'rb_90x63', category: 'fittings', subGroup: 'Reducers', name: '90x63mm RB', nameKannada: '90x63mm ಆರ್‌ಬಿ', size: '90x63mm', unit: 'Nos', unitType: 'default' },
   { id: 'rb_110x90', category: 'fittings', subGroup: 'Reducers', name: '110x90mm RB', nameKannada: '110x90mm ಆರ್‌ಬಿ', size: '110x90mm', unit: 'Nos', unitType: 'default' },
+  { id: 'rb_110x63', category: 'fittings', subGroup: 'Reducers', name: '110x63mm RB', nameKannada: '110x63mm ಆರ್‌ಬಿ', size: '110x63mm', unit: 'Nos', unitType: 'default' },
   { id: 'rb_50x40', category: 'fittings', subGroup: 'Reducers', name: '50x40mm RB', nameKannada: '50x40mm ಆರ್‌ಬಿ', size: '50x40mm', unit: 'Nos', unitType: 'default' },
   { id: 'rb_40x32', category: 'fittings', subGroup: 'Reducers', name: '40x32mm RB', nameKannada: '40x32mm ಆರ್‌ಬಿ', size: '40x32mm', unit: 'Nos', unitType: 'default' },
-  // Reducing Bush (NEW)
+  { id: 'rb_2.5x2inch', category: 'fittings', subGroup: 'Reducers', name: '2.5x2" UPVC RB', nameKannada: '2.5x2" UPVC ಆರ್‌ಬಿ', size: '2.5x2"', unit: 'Nos', unitType: 'default' },
+  // Reducing Bush
   { id: 'bush_50x25', category: 'fittings', subGroup: 'Bushes', name: '50x25mm Bush', nameKannada: '50x25mm ಬುಶ್', size: '50x25mm', unit: 'Nos', unitType: 'default' },
   { id: 'bush_63x50', category: 'fittings', subGroup: 'Bushes', name: '63x50mm Bush', nameKannada: '63x50mm ಬುಶ್', size: '63x50mm', unit: 'Nos', unitType: 'default' },
   { id: 'bush_75x63', category: 'fittings', subGroup: 'Bushes', name: '75x63mm Bush', nameKannada: '75x63mm ಬುಶ್', size: '75x63mm', unit: 'Nos', unitType: 'default' },
@@ -110,13 +120,35 @@ export const materials = [
   { id: 'mta_32mm', category: 'fittings', subGroup: 'MTA', name: '32mm MTA', nameKannada: '32mm MTA', size: '32mm', unit: 'Nos', unitType: 'default' },
   { id: 'mta_50mm', category: 'fittings', subGroup: 'MTA', name: '50mm MTA', nameKannada: '50mm MTA', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'mta_63mm', category: 'fittings', subGroup: 'MTA', name: '63mm MTA', nameKannada: '63mm MTA', size: '63mm', unit: 'Nos', unitType: 'default' },
+  { id: 'mta_75mm', category: 'fittings', subGroup: 'MTA', name: '75mm MTA', nameKannada: '75mm MTA', size: '75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'mta_2inch_upvc', category: 'fittings', subGroup: 'MTA', name: '2" UPVC MTA', nameKannada: '2" UPVC MTA', size: '2"', unit: 'Nos', unitType: 'default' },
   // FTA
   { id: 'fta_20mm', category: 'fittings', subGroup: 'FTA', name: '20mm FTA', nameKannada: '20mm FTA', size: '20mm', unit: 'Nos', unitType: 'default' },
   { id: 'fta_25mm', category: 'fittings', subGroup: 'FTA', name: '25mm FTA', nameKannada: '25mm FTA', size: '25mm', unit: 'Nos', unitType: 'default' },
   { id: 'fta_32mm', category: 'fittings', subGroup: 'FTA', name: '32mm FTA', nameKannada: '32mm FTA', size: '32mm', unit: 'Nos', unitType: 'default' },
   { id: 'fta_50mm', category: 'fittings', subGroup: 'FTA', name: '50mm FTA', nameKannada: '50mm FTA', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'fta_63mm', category: 'fittings', subGroup: 'FTA', name: '63mm FTA', nameKannada: '63mm FTA', size: '63mm', unit: 'Nos', unitType: 'default' },
-  // Sockets
+  { id: 'fta_75mm', category: 'fittings', subGroup: 'FTA', name: '75mm FTA', nameKannada: '75mm FTA', size: '75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'fta_2inch_upvc', category: 'fittings', subGroup: 'FTA', name: '2" UPVC FTA', nameKannada: '2" UPVC FTA', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'fta_2.5inch_upvc', category: 'fittings', subGroup: 'FTA', name: '2.5" UPVC FTA', nameKannada: '2.5" UPVC FTA', size: '2.5"', unit: 'Nos', unitType: 'default' },
+  // Shoe
+  { id: 'shoe_20mm', category: 'fittings', subGroup: 'Shoe', name: '20mm Shoe', nameKannada: '20mm ಶೂ', size: '20mm', unit: 'Nos', unitType: 'default' },
+  { id: 'shoe_32mm', category: 'fittings', subGroup: 'Shoe', name: '32mm Shoe', nameKannada: '32mm ಶೂ', size: '32mm', unit: 'Nos', unitType: 'default' },
+  // Collar
+  { id: 'collar_20mm', category: 'fittings', subGroup: 'Collar', name: '20mm Collar', nameKannada: '20mm ಕಾಲರ್', size: '20mm', unit: 'Nos', unitType: 'default' },
+  { id: 'collar_90mm', category: 'fittings', subGroup: 'Collar', name: '90mm Collar', nameKannada: '90mm ಕಾಲರ್', size: '90mm', unit: 'Nos', unitType: 'default' },
+  { id: 'collar_2inch_upvc', category: 'fittings', subGroup: 'Collar', name: '2" UPVC Collar', nameKannada: '2" UPVC ಕಾಲರ್', size: '2"', unit: 'Nos', unitType: 'default' },
+  // UPVC Elbows
+  { id: 'elbow_2inch_upvc', category: 'fittings', subGroup: 'UPVC Elbows', name: '2" UPVC Elbow', nameKannada: '2" UPVC ಎಲ್ಬೋ', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'elbow_2.5inch_upvc', category: 'fittings', subGroup: 'UPVC Elbows', name: '2.5" UPVC Elbow', nameKannada: '2.5" UPVC ಎಲ್ಬೋ', size: '2.5"', unit: 'Nos', unitType: 'default' },
+  // UPVC Tees
+  { id: 'tee_2inch_upvc', category: 'fittings', subGroup: 'UPVC Tees', name: '2" UPVC T', nameKannada: '2" UPVC ಟೀ', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'tee_2.5inch_upvc', category: 'fittings', subGroup: 'UPVC Tees', name: '2.5" UPVC T', nameKannada: '2.5" UPVC ಟೀ', size: '2.5"', unit: 'Nos', unitType: 'default' },
+  // Peddle Flange
+  { id: 'peddle_flange_20mm', category: 'fittings', subGroup: 'Peddle Flange', name: '20mm Peddle Flange', nameKannada: '20mm ಪೆಡಲ್ ಫ್ಲಾಂಜ್', size: '20mm', unit: 'Nos', unitType: 'default' },
+  { id: 'peddle_flange_63mm', category: 'fittings', subGroup: 'Peddle Flange', name: '63mm Peddle Flange', nameKannada: '63mm ಪೆಡಲ್ ಫ್ಲಾಂಜ್', size: '63mm', unit: 'Nos', unitType: 'default' },
+  { id: 'peddle_flange_2inch', category: 'fittings', subGroup: 'Peddle Flange', name: '2" UPVC Peddle Flange', nameKannada: '2" UPVC ಪೆಡಲ್ ಫ್ಲಾಂಜ್', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'peddle_flange_2.5inch', category: 'fittings', subGroup: 'Peddle Flange', name: '2.5" UPVC Peddle Flange', nameKannada: '2.5" UPVC ಪೆಡಲ್ ಫ್ಲಾಂಜ್', size: '2.5"', unit: 'Nos', unitType: 'default' },
   { id: 'socket_50mm', category: 'fittings', subGroup: 'Sockets', name: '50mm Socket', nameKannada: '50mm ಸಾಕೆಟ್', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'socket_63mm', category: 'fittings', subGroup: 'Sockets', name: '63mm Socket', nameKannada: '63mm ಸಾಕೆಟ್', size: '63mm', unit: 'Nos', unitType: 'default' },
   { id: 'socket_75mm', category: 'fittings', subGroup: 'Sockets', name: '75mm Socket', nameKannada: '75mm ಸಾಕೆಟ್', size: '75mm', unit: 'Nos', unitType: 'default' },
@@ -136,22 +168,28 @@ export const materials = [
   { id: 'flange_63mm', category: 'fittings', subGroup: 'Others', name: '63mm Flange Set', nameKannada: '63mm ಫ್ಲೇಂಜ್ ಸೆಟ್', size: '63mm', unit: 'Set', unitType: 'default' },
 
   // ========== VALVES & NRV ==========
+  { id: 'ball_valve_32mm', category: 'valves', name: '32mm Ball Valve', nameKannada: '32mm ಬಾಲ್ ವಾಲ್ವ್', size: '32mm', unit: 'Nos', unitType: 'default' },
   { id: 'ball_valve_50mm', category: 'valves', name: '50mm Ball Valve', nameKannada: '50mm ಬಾಲ್ ವಾಲ್ವ್', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'ball_valve_63mm', category: 'valves', name: '63mm Ball Valve', nameKannada: '63mm ಬಾಲ್ ವಾಲ್ವ್', size: '63mm', unit: 'Nos', unitType: 'default' },
   { id: 'ball_valve_75mm', category: 'valves', name: '75mm Ball Valve', nameKannada: '75mm ಬಾಲ್ ವಾಲ್ವ್', size: '75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'ball_valve_90mm', category: 'valves', name: '90mm Ball Valve', nameKannada: '90mm ಬಾಲ್ ವಾಲ್ವ್', size: '90mm', unit: 'Nos', unitType: 'default' },
+  { id: 'ball_valve_110mm', category: 'valves', name: '110mm Ball Valve', nameKannada: '110mm ಬಾಲ್ ವಾಲ್ವ್', size: '110mm', unit: 'Nos', unitType: 'default' },
   { id: 'ball_valve_2inch', category: 'valves', name: '2" Ball Valve', nameKannada: '2" ಬಾಲ್ ವಾಲ್ವ್', size: '2"', unit: 'Nos', unitType: 'default' },
+  { id: 'spring_nrv_32mm', category: 'valves', name: '32mm Spring NRV', nameKannada: '32mm ಸ್ಪ್ರಿಂಗ್ NRV', size: '32mm', unit: 'Nos', unitType: 'default' },
   { id: 'spring_nrv_50mm', category: 'valves', name: '50mm Spring NRV', nameKannada: '50mm ಸ್ಪ್ರಿಂಗ್ NRV', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'spring_nrv_63mm', category: 'valves', name: '63mm Spring NRV', nameKannada: '63mm ಸ್ಪ್ರಿಂಗ್ NRV', size: '63mm', unit: 'Nos', unitType: 'default' },
   { id: 'spring_nrv_75mm', category: 'valves', name: '75mm Spring NRV', nameKannada: '75mm ಸ್ಪ್ರಿಂಗ್ NRV', size: '75mm', unit: 'Nos', unitType: 'default' },
   { id: 'gate_valve_50mm', category: 'valves', name: '50mm Gate Valve', nameKannada: '50mm ಗೇಟ್ ವಾಲ್ವ್', size: '50mm', unit: 'Nos', unitType: 'default' },
   { id: 'gate_valve_63mm', category: 'valves', name: '63mm Gate Valve', nameKannada: '63mm ಗೇಟ್ ವಾಲ್ವ್', size: '63mm', unit: 'Nos', unitType: 'default' },
   { id: 'butterfly_valve', category: 'valves', name: 'Butterfly Valve', nameKannada: 'ಬಟರ್‌ಫ್ಲೈ ವಾಲ್ವ್', size: '', unit: 'Nos', unitType: 'default' },
-  // NEW valves
   { id: 'float_valve', category: 'valves', name: 'Float Valve', nameKannada: 'ಫ್ಲೋಟ್ ವಾಲ್ವ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'air_release_valve', category: 'valves', name: 'Air Release Valve', nameKannada: 'ಏರ್ ರಿಲೀಸ್ ವಾಲ್ವ್', size: '', unit: 'Nos', unitType: 'default' },
 
   // ========== DRAINS, INLETS, NOZZLES ==========
   { id: 'main_drain_abs', category: 'drains', name: 'ABS Main Drain Plate with Screw', nameKannada: 'ABS ಮೈನ್ ಡ್ರೈನ್ ಪ್ಲೇಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'main_drain_abs_plain', category: 'drains', name: 'ABS Main Drain (Plain)', nameKannada: 'ABS ಮೈನ್ ಡ್ರೈನ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'massage_jet_cap', category: 'drains', name: 'Massage Jet Cap', nameKannada: 'ಮಸಾಜ್ ಜೆಟ್ ಕ್ಯಾಪ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'air_controller', category: 'drains', name: 'Air Controller', nameKannada: 'ಏರ್ ಕಂಟ್ರೋಲರ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'main_drain_ss', category: 'drains', name: 'SS Main Drain Plate', nameKannada: 'SS ಮೈನ್ ಡ್ರೈನ್ ಪ್ಲೇಟ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'skimmer_abs', category: 'drains', name: 'ABS Skimmer Plate', nameKannada: 'ABS ಸ್ಕಿಮ್ಮರ್ ಪ್ಲೇಟ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'skimmer_ss', category: 'drains', name: 'SS Skimmer Plate', nameKannada: 'SS ಸ್ಕಿಮ್ಮರ್ ಪ್ಲೇಟ್', size: '', unit: 'Nos', unitType: 'default' },
@@ -164,13 +202,18 @@ export const materials = [
   { id: 'vacuum_point', category: 'drains', name: 'Vacuum Point', nameKannada: 'ವ್ಯಾಕ್ಯೂಮ್ ಪಾಯಿಂಟ್', size: '', unit: 'Nos', unitType: 'default' },
 
   // ========== LIGHTS & ELECTRICAL ==========
-  { id: 'led_light_12w', category: 'lights', name: 'LED Underwater Light 12W', nameKannada: 'LED ಅಂಡರ್‌ವಾಟರ್ ಲೈಟ್ 12W', size: '12W', unit: 'Nos', unitType: 'default' },
+  { id: 'led_light_6w', category: 'lights', name: 'LED Water Light 6W', nameKannada: 'LED ವಾಟರ್ ಲೈಟ್ 6W', size: '6W', unit: 'Nos', unitType: 'default' },
+  { id: 'led_light_12w', category: 'lights', name: 'LED Underwater Light 12W with Driver', nameKannada: 'LED ಅಂಡರ್‌ವಾಟರ್ ಲೈಟ್ 12W', size: '12W', unit: 'Nos', unitType: 'default' },
   { id: 'led_light_18w', category: 'lights', name: 'LED Underwater Light 18W', nameKannada: 'LED ಅಂಡರ್‌ವಾಟರ್ ಲೈಟ್ 18W', size: '18W', unit: 'Nos', unitType: 'default' },
   { id: 'led_light_24w', category: 'lights', name: 'LED Underwater Light 24W', nameKannada: 'LED ಅಂಡರ್‌ವಾಟರ್ ಲೈಟ್ 24W', size: '24W', unit: 'Nos', unitType: 'default' },
   { id: 'light_driver', category: 'lights', name: 'LED Driver', nameKannada: 'LED ಡ್ರೈವರ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'light_niche', category: 'lights', name: 'Light Niche', nameKannada: 'ಲೈಟ್ ನಿಚ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'controller', category: 'lights', name: 'Controller', nameKannada: 'ಕಂಟ್ರೋಲರ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'magnetic_switch', category: 'lights', name: 'Magnetic Switch', nameKannada: 'ಮ್ಯಾಗ್ನೆಟಿಕ್ ಸ್ವಿಚ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'magnetic_tube', category: 'lights', name: 'Magnetic Tube', nameKannada: 'ಮ್ಯಾಗ್ನೆಟಿಕ್ ಟ್ಯೂಬ್', size: '', unit: 'Meter', unitType: 'pipes' },
   { id: 'push_button', category: 'lights', name: 'Push Button', nameKannada: 'ಪುಶ್ ಬಟನ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'cable_1.5mm_2core', category: 'lights', name: '1.5mm 2 Core Cable', nameKannada: '1.5mm 2 ಕೋರ್ ಕೇಬಲ್', size: '1.5mm', unit: 'Coil', unitType: 'default' },
+  { id: 'cable_2.5mm_2core', category: 'lights', name: '2.5mm 2 Core Cable', nameKannada: '2.5mm 2 ಕೋರ್ ಕೇಬಲ್', size: '2.5mm', unit: 'Coil', unitType: 'default' },
   { id: 'cable_1.5sqmm', category: 'lights', name: '1.5 sqmm Cable', nameKannada: '1.5 sqmm ಕೇಬಲ್', size: '1.5 sqmm', unit: 'Meter', unitType: 'cables' },
   { id: 'cable_2.5sqmm', category: 'lights', name: '2.5 sqmm Cable', nameKannada: '2.5 sqmm ಕೇಬಲ್', size: '2.5 sqmm', unit: 'Meter', unitType: 'cables' },
   { id: 'cable_4sqmm', category: 'lights', name: '4 sqmm Cable', nameKannada: '4 sqmm ಕೇಬಲ್', size: '4 sqmm', unit: 'Meter', unitType: 'cables' },
@@ -178,7 +221,6 @@ export const materials = [
   { id: 'duck_box', category: 'lights', name: 'Duck Box (Junction Box)', nameKannada: 'ಡಕ್ ಬಾಕ್ಸ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'mcb_box', category: 'lights', name: 'MCB Box', nameKannada: 'MCB ಬಾಕ್ಸ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'mcb', category: 'lights', name: 'MCB', nameKannada: 'MCB', size: '', unit: 'Nos', unitType: 'default' },
-  // NEW electrical items
   { id: 'elcb_rccb', category: 'lights', name: 'ELCB / RCCB', nameKannada: 'ELCB / RCCB', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'timer_switch', category: 'lights', name: 'Timer Switch', nameKannada: 'ಟೈಮರ್ ಸ್ವಿಚ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'conduit_pipe_20mm', category: 'lights', name: '20mm Conduit Pipe', nameKannada: '20mm ಕಂಡ್ಯೂಟ್ ಪೈಪ್', size: '20mm', unit: 'Length', unitType: 'pipes' },
@@ -187,28 +229,38 @@ export const materials = [
   // ========== CHEMICALS & SOLVENTS ==========
   { id: 'pvc_solvent_small', category: 'chemicals', name: 'PVC Solvent (Small)', nameKannada: 'PVC ಸಾಲ್ವೆಂಟ್ (ಸಣ್ಣ)', size: '100ml', unit: 'Nos', unitType: 'solvents' },
   { id: 'pvc_solvent_large', category: 'chemicals', name: 'PVC Solvent (Large)', nameKannada: 'PVC ಸಾಲ್ವೆಂಟ್ (ದೊಡ್ಡ)', size: '500ml', unit: 'Nos', unitType: 'solvents' },
+  { id: 'bolt_nut_8mm', category: 'fasteners', name: '8mm Bolt & Nut', nameKannada: '8mm ಬೋಲ್ಟ್ & ನಟ್', size: '8mm', unit: 'Nos', unitType: 'default' },
+  { id: 'wall_bracket', category: 'fasteners', name: 'Wall Bracket', nameKannada: 'ವಾಲ್ ಬ್ರಾಕೆಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'bracket_6inch', category: 'fasteners', name: '6 Inch Bracket Channel', nameKannada: '6 ಇಂಚ್ ಬ್ರಾಕೆಟ್ ಚ್ಯಾನಲ್', size: '6"', unit: 'Nos', unitType: 'default' },
+  { id: 'bracket_1feet', category: 'fasteners', name: '1 Feet Bracket Channel', nameKannada: '1 ಫೀಟ್ ಬ್ರಾಕೆಟ್ ಚ್ಯಾನಲ್', size: '1 Feet', unit: 'Nos', unitType: 'default' },
+  { id: 'bracket_2.5feet', category: 'fasteners', name: '2.5 Feet Bracket Channel', nameKannada: '2.5 ಫೀಟ್ ಬ್ರಾಕೆಟ್ ಚ್ಯಾನಲ್', size: '2.5 Feet', unit: 'Nos', unitType: 'default' },
+  { id: 'pipe_clamp_50mm', category: 'fasteners', name: '50mm Pipe Clamp', nameKannada: '50mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '50mm', unit: 'Nos', unitType: 'default' },
+  { id: 'pipe_clamp_63mm', category: 'fasteners', name: '63mm Pipe Clamp', nameKannada: '63mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '63mm', unit: 'Nos', unitType: 'default' },
+  { id: 'pipe_clamp_75mm', category: 'fasteners', name: '75mm Pipe Clamp', nameKannada: '75mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '75mm', unit: 'Nos', unitType: 'default' },
+  { id: 'u_bolt_63mm', category: 'fasteners', name: '63mm U-Bolt & Nut', nameKannada: '63mm U-ಬೋಲ್ಟ್ & ನಟ್', size: '63mm', unit: 'Nos', unitType: 'default' },
+  { id: 'u_bolt_90mm', category: 'fasteners', name: '90mm U-Bolt & Nut', nameKannada: '90mm U-ಬೋಲ್ಟ್ & ನಟ್', size: '90mm', unit: 'Nos', unitType: 'default' },
+  { id: 'u_bolt_110mm', category: 'fasteners', name: '110mm U-Bolt & Nut', nameKannada: '110mm U-ಬೋಲ್ಟ್ & ನಟ್', size: '110mm', unit: 'Nos', unitType: 'default' },
+  { id: 'u_bolt_small', category: 'fasteners', name: 'U-Bolt (Small)', nameKannada: 'U-ಬೋಲ್ಟ್ (ಸಣ್ಣ)', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'u_bolt_large', category: 'fasteners', name: 'U-Bolt (Large)', nameKannada: 'U-ಬೋಲ್ಟ್ (ದೊಡ್ಡ)', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'bolt_nut_set', category: 'fasteners', name: 'Bolt & Nut Set', nameKannada: 'ಬೋಲ್ಟ್ & ನಟ್ ಸೆಟ್', size: '', unit: 'Set', unitType: 'default' },
+  { id: 'bombay_nails', category: 'fasteners', name: 'Bombay Nails', nameKannada: 'ಬಾಂಬೆ ಮೋಳೆ', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'wood_gutta', category: 'fasteners', name: 'Wood Gutta', nameKannada: 'ವುಡ್ ಗುಟ್ಟ', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'nails_2inch', category: 'fasteners', name: '2" Nails', nameKannada: '2" ಮೋಳೆ', size: '2"', unit: 'Kg', unitType: 'nails' },
+  { id: 'nails_3inch', category: 'fasteners', name: '3" Nails', nameKannada: '3" ಮೋಳೆ', size: '3"', unit: 'Kg', unitType: 'nails' },
+  { id: 'concrete_screw', category: 'fasteners', name: 'Concrete Screw', nameKannada: 'ಕಾಂಕ್ರೀಟ್ ಸ್ಕ್ರೂ', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'anchor_bolt', category: 'fasteners', name: 'Anchor Bolt', nameKannada: 'ಆಂಕರ್ ಬೋಲ್ಟ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'gi_wire', category: 'fasteners', name: 'GI Wire', nameKannada: 'GI ವೈರ್', size: '', unit: 'Kg', unitType: 'default' },
+
+  // ========== CHEMICALS & SOLVENTS ==========
+  { id: 'pvc_solvent_small', category: 'chemicals', name: 'PVC Solvent ', nameKannada: 'PVC ಸಾಲ್ವೆಂಟ್ (ಸಣ್ಣ)', size: '100ml', unit: 'Nos', unitType: 'solvents' },
+  { id: 'pvc_solvent_large', category: 'chemicals', name: 'PVC Solvent ', nameKannada: 'PVC ಸಾಲ್ವೆಂಟ್ (ದೊಡ್ಡ)', size: '500ml', unit: 'Nos', unitType: 'solvents' },
   { id: 'upvc_solvent', category: 'chemicals', name: 'UPVC Solvent', nameKannada: 'UPVC ಸಾಲ್ವೆಂಟ್', size: '', unit: 'Liter', unitType: 'solvents' },
-  // NEW
   { id: 'pvc_primer', category: 'chemicals', name: 'PVC Primer', nameKannada: 'PVC ಪ್ರೈಮರ್', size: '', unit: 'Nos', unitType: 'solvents' },
   { id: 'holdtite', category: 'chemicals', name: 'Holdtite', nameKannada: 'ಹೋಲ್ಡ್‌ಟೈಟ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'mseal', category: 'chemicals', name: 'M-Seal', nameKannada: 'M-ಸೀಲ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'thread_ball', category: 'chemicals', name: 'Thread Ball (Teflon)', nameKannada: 'ಥ್ರೆಡ್ ಬಾಲ್ (ಟೆಫ್ಲಾನ್)', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'silicon_sealant', category: 'chemicals', name: 'Silicon Sealant', nameKannada: 'ಸಿಲಿಕಾನ್ ಸೀಲೆಂಟ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'araldite', category: 'chemicals', name: 'Araldite', nameKannada: 'ಅರಾಲ್ಡೈಟ್', size: '', unit: 'Nos', unitType: 'default' },
-
-  // ========== FASTENERS & SUPPORTS ==========
-  { id: 'wall_bracket', category: 'fasteners', name: 'Wall Bracket', nameKannada: 'ವಾಲ್ ಬ್ರಾಕೆಟ್', size: '', unit: 'Nos', unitType: 'default' },
-  { id: 'pipe_clamp_50mm', category: 'fasteners', name: '50mm Pipe Clamp', nameKannada: '50mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '50mm', unit: 'Nos', unitType: 'default' },
-  { id: 'pipe_clamp_63mm', category: 'fasteners', name: '63mm Pipe Clamp', nameKannada: '63mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '63mm', unit: 'Nos', unitType: 'default' },
-  { id: 'pipe_clamp_75mm', category: 'fasteners', name: '75mm Pipe Clamp', nameKannada: '75mm ಪೈಪ್ ಕ್ಲ್ಯಾಂಪ್', size: '75mm', unit: 'Nos', unitType: 'default' },
-  { id: 'u_bolt_small', category: 'fasteners', name: 'U-Bolt (Small)', nameKannada: 'U-ಬೋಲ್ಟ್ (ಸಣ್ಣ)', size: '', unit: 'Nos', unitType: 'default' },
-  { id: 'u_bolt_large', category: 'fasteners', name: 'U-Bolt (Large)', nameKannada: 'U-ಬೋಲ್ಟ್ (ದೊಡ್ಡ)', size: '', unit: 'Nos', unitType: 'default' },
-  { id: 'bolt_nut_set', category: 'fasteners', name: 'Bolt & Nut Set', nameKannada: 'ಬೋಲ್ಟ್ & ನಟ್ ಸೆಟ್', size: '', unit: 'Set', unitType: 'default' },
-  { id: 'nails_2inch', category: 'fasteners', name: '2" Nails', nameKannada: '2" ಮೊಳೆ', size: '2"', unit: 'Kg', unitType: 'nails' },
-  { id: 'nails_3inch', category: 'fasteners', name: '3" Nails', nameKannada: '3" ಮೊಳೆ', size: '3"', unit: 'Kg', unitType: 'nails' },
-  { id: 'concrete_screw', category: 'fasteners', name: 'Concrete Screw', nameKannada: 'ಕಾಂಕ್ರೀಟ್ ಸ್ಕ್ರೂ', size: '', unit: 'Nos', unitType: 'default' },
-  { id: 'anchor_bolt', category: 'fasteners', name: 'Anchor Bolt', nameKannada: 'ಆಂಕರ್ ಬೋಲ್ಟ್', size: '', unit: 'Nos', unitType: 'default' },
-  { id: 'gi_wire', category: 'fasteners', name: 'GI Wire', nameKannada: 'GI ವೈರ್', size: '', unit: 'Kg', unitType: 'default' },
 
   // ========== ACCESSORIES & TOOLS ==========
   { id: 'waterproof_tape', category: 'accessories', name: 'Waterproof Tape', nameKannada: 'ವಾಟರ್‌ಪ್ರೂಫ್ ಟೇಪ್', size: '', unit: 'Nos', unitType: 'default' },
@@ -224,6 +276,8 @@ export const materials = [
   // NEW accessories
   { id: 'foot_valve', category: 'accessories', name: 'Foot Valve', nameKannada: 'ಫುಟ್ ವಾಲ್ವ್', size: '', unit: 'Nos', unitType: 'default' },
   { id: 'test_plug', category: 'accessories', name: 'Test Plug', nameKannada: 'ಟೆಸ್ಟ್ ಪ್ಲಗ್', size: '', unit: 'Nos', unitType: 'default' },
+  { id: 'ms_drill_bit_10mm', category: 'accessories', name: '10mm MS Drill Bit', nameKannada: '10mm MS ಡ್ರಿಲ್ ಬಿಟ್', size: '10mm', unit: 'Nos', unitType: 'default' },
+  { id: 'blade', category: 'accessories', name: 'Blade (Cutter)', nameKannada: 'ಬ್ಲೇಡ್ (ಕಟ್ಟರ್)', size: '', unit: 'Nos', unitType: 'default' },
 ];
 
 // Predefined site names for quick selection (empty – sites come from saved list history)
